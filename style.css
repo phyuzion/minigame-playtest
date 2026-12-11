@@ -30,11 +30,12 @@ h1 {
 .hero p, footer { color: var(--muted); }
 .hero p { margin: 10px 0 0; }
 .hero .brand { color: var(--accent); margin: 0 0 14px; }
+.section-title { margin: 24px 0 0; font-size: 1.28rem; }
 .grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
-  padding: 26px 0 40px;
+  padding: 14px 0 16px;
 }
 article { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: clip; }
 .shot { display: block; position: relative; aspect-ratio: 16/10; background: #080b0f; border-bottom: 1px solid var(--line); }
@@ -56,7 +57,7 @@ article { min-width: 0; background: var(--panel); border: 1px solid var(--line);
 h2 { font-size: 1.15rem; line-height: 1.25; margin: 0 0 5px; overflow-wrap: anywhere; }
 .card-copy p { margin: 0; color: var(--muted); font-size: .875rem; word-break: keep-all; overflow-wrap: anywhere; }
 .genre { color: var(--accent); margin-right: .25em; }
-footer { text-align: center; padding-bottom: 25px !important; font-size: .875rem; }
+footer { text-align: center; padding-top: 24px !important; padding-bottom: 25px !important; font-size: .875rem; }
 footer a { color: inherit; }
 .credits { padding-top: 26px; padding-bottom: 26px; }
 .credits h1 { margin-top: 16px; font-size: clamp(2rem, 5vw, 3rem); }
