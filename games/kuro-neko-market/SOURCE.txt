@@ -1,0 +1,5 @@
+Kuro Neko Market
+Genre: 캐주얼
+Source: https://github.com/js13kGames/kuro-neko-market
+License: GPLv3 (see source archive for third-party notices)
+Browser build: https://github.com/js13kGames/games/tree/b83a9e26601a5b4c03105f7e047465d01d7216b7/games/kuro-neko-market

@@ -1,0 +1,5 @@
+HexGL
+Genre: 3D 레이싱
+Source: https://github.com/BKcore/HexGL/tree/6addc95a2fce3bf05f4d751823cc054c61a16d68
+License: MIT, 일부 파일에 별도 고지
+Local adaptation: removed the remote analytics loader and used the bundled favicon. The author archive is unchanged.

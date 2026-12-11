@@ -1,0 +1,3 @@
+Source: https://github.com/pazpop/arcadepipe/tree/7101689ef2910dbd842d781b5506cdd8a6521b3c
+License: MIT
+The original soundtrack is not included. Sound effects are generated in the game.

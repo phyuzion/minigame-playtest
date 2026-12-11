@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎵 Rhythm Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- SCREENS -->
+  <div id="screen-menu" class="screen active">
+    <div class="menu-container">
+      <h1 class="title">🎵 RHYTHM GAME</h1>
+      <p class="subtitle">Nhấn phím theo nhịp nhạc!</p>
+
+      <div class="song-list">
+        <h2>Chọn bài hát</h2>
+        <div class="song-card selected" data-song="0">
+          <div class="song-icon">🎸</div>
+          <div class="song-info">
+            <div class="song-name">Rock Beat</div>
+            <div class="song-bpm">120 BPM · Dễ</div>
+          </div>
+          <div class="song-diff easy">★★☆☆☆</div>
+        </div>
+        <div class="song-card" data-song="1">
+          <div class="song-icon">🎹</div>
+          <div class="song-info">
+            <div class="song-name">Piano Flow</div>
+            <div class="song-bpm">140 BPM · Trung bình</div>
+          </div>
+          <div class="song-diff medium">★★★☆☆</div>
+        </div>
+        <div class="song-card" data-song="2">
+          <div class="song-icon">🥁</div>
+          <div class="song-info">
+            <div class="song-name">Drum Frenzy</div>
+            <div class="song-bpm">180 BPM · Khó</div>
+          </div>
+          <div class="song-diff hard">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="key-guide">
+        <h3>Phím điều khiển</h3>
+        <div class="keys">
+          <div class="key-item"><kbd>D</kbd><span>Đỏ</span></div>
+          <div class="key-item"><kbd>F</kbd><span>Xanh lá</span></div>
+          <div class="key-item"><kbd>J</kbd><span>Xanh dương</span></div>
+          <div class="key-item"><kbd>K</kbd><span>Vàng</span></div>
+        </div>
+      </div>
+
+      <button id="btn-start" class="btn-primary">▶ BẮT ĐẦU</button>
+    </div>
+  </div>
+
+  <div id="screen-game" class="screen">
+    <canvas id="gameCanvas"></canvas>
+    <div id="hud">
+      <div id="hud-score">
+        <div class="hud-label">ĐIỂM</div>
+        <div id="score-display">0</div>
+      </div>
+      <div id="hud-center">
+        <div id="song-title-hud"></div>
+        <div id="combo-display" class="combo-hidden">
+          <span id="combo-number">0</span>
+          <span class="combo-label">COMBO</span>
+        </div>
+      </div>
+      <div id="hud-right">
+        <div class="hud-label">CHÍNH XÁC</div>
+        <div id="accuracy-display">100%</div>
+      </div>
+    </div>
+    <div id="judgment-display"></div>
+    <button id="btn-pause" class="btn-pause">⏸</button>
+  </div>
+
+  <div id="screen-pause" class="screen">
+    <div class="pause-container">
+      <h2>⏸ TẠM DỪNG</h2>
+      <button id="btn-resume" class="btn-primary">▶ Tiếp tục</button>
+      <button id="btn-restart" class="btn-secondary">↺ Chơi lại</button>
+      <button id="btn-menu-from-pause" class="btn-secondary">🏠 Menu</button>
+    </div>
+  </div>
+
+  <div id="screen-result" class="screen">
+    <div class="result-container">
+      <h2 id="result-title">KẾT QUẢ</h2>
+      <div id="result-grade" class="grade">S</div>
+      <div class="result-stats">
+        <div class="stat-row">
+          <span>Điểm số</span>
+          <span id="result-score">0</span>
+        </div>
+        <div class="stat-row">
+          <span>Chính xác</span>
+          <span id="result-accuracy">0%</span>
+        </div>
+        <div class="stat-row">
+          <span>Max Combo</span>
+          <span id="result-combo">0</span>
+        </div>
+        <div class="stat-row perfect">
+          <span>PERFECT</span>
+          <span id="result-perfect">0</span>
+        </div>
+        <div class="stat-row great">
+          <span>GREAT</span>
+          <span id="result-great">0</span>
+        </div>
+        <div class="stat-row good">
+          <span>GOOD</span>
+          <span id="result-good">0</span>
+        </div>
+        <div class="stat-row miss">
+          <span>MISS</span>
+          <span id="result-miss">0</span>
+        </div>
+      </div>
+      <div class="result-buttons">
+        <button id="btn-play-again" class="btn-primary">↺ Chơi lại</button>
+        <button id="btn-menu-from-result" class="btn-secondary">🏠 Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

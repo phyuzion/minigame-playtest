@@ -1,0 +1,3 @@
+Source: https://github.com/DYBInh2k5/Rhythm-Game/tree/b55a07d4e56185b45ed995333186ca45ee6a9929
+License: MIT
+The author declares MIT in the upstream README. Music and sound are synthesized by the code.

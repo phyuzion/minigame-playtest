@@ -1,0 +1,5 @@
+hextris
+Genre: 퍼즐
+Source: https://github.com/Hextris/hextris/tree/3f4847dc8fd7dab3d1c87e6324b9159d92fbd396
+License: GPLv3
+Local adaptation: removed remote analytics, external scripts and the web font. The author archive is unchanged.
